@@ -9,9 +9,9 @@
   var pref = null;
   try{ pref = localStorage.getItem("md_device"); }catch(e){}
   var isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent) || window.innerWidth <= 768;
-  var target = pref === "desktop" ? "mondeen76-desktop.html"
-             : pref === "mobile"  ? "mondeen76-mobile.html"
-             : isMobile ? "mondeen76-mobile.html" : "mondeen76-desktop.html";
+  var target = pref === "desktop" ? "mondeen91-desktop.html"
+             : pref === "mobile"  ? "mondeen91-mobile.html"
+             : isMobile ? "mondeen91-mobile.html" : "mondeen91-desktop.html";
   location.replace(target);
 })();
 </script>
@@ -19,6 +19,6 @@
 </head>
 <body>
 <p>MonDeen se charge\u2026</p>
-<p><a href="mondeen76-desktop.html">Version ordinateur</a> \u00b7 <a href="mondeen76-mobile.html">Version mobile</a></p>
+<p><a href="mondeen91-desktop.html">Version ordinateur</a> \u00b7 <a href="mondeen91-mobile.html">Version mobile</a></p>
 </body>
 </html>
