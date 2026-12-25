@@ -9628,11 +9628,14 @@ window.MH={
             '<span>Mon cher frère, un espace pensé pour toi, pour apprendre, te recentrer et avancer vers Allah à ton rythme.</span></span>' +
             '<span class="md115-arrow" aria-hidden="true">→</span></button>' +
         '</div>' +
-        '<p style="text-align:center;margin:1.1rem 0 0;">' +
+        '<p style="text-align:center;margin:1.4rem 0 0;">' +
           '<button type="button" data-mda-entry-login style="appearance:none;cursor:pointer;' +
-          'background:transparent;border:1px solid var(--line);border-radius:999px;' +
-          'padding:.8rem 1.6rem;font:inherit;font-weight:600;color:var(--head);">' +
+          'background:var(--terra,#7A5648);border:1px solid var(--terra,#7A5648);border-radius:999px;' +
+          'padding:1rem 2.2rem;font:inherit;font-size:1.05rem;font-weight:700;color:#FFF8F1;' +
+          'box-shadow:0 10px 24px rgba(92,61,46,.25);">' +
           'J’ai déjà un compte — me connecter</button></p>' +
+        '<p style="text-align:center;margin:.6rem 0 0;font-size:.88rem;color:var(--taupe);">' +
+          'Ton espace femme ou homme sera retrouvé automatiquement.</p>' +
         '<footer class="md115-foot">' +
           '<p class="mda-pillars md115-pillars"><span>Planner</span><i></i><span>Mes Cours</span><i></i>' +
           '<span>Mon Hifz</span><i></i><span>Éducation islamique</span><i></i>' +
@@ -9742,7 +9745,13 @@ window.MH={
   function accountHTML() {
     var m = me(), p = profile(), admin = isAdmin();
     var h = '';
-    h += '<h2 class="mda-h">Mon compte</h2>' +
+    /* v121 : pas de titre répété, actions compte en haut, bien visibles */
+    h += (m
+      ? '<p style="display:flex;justify-content:flex-end;margin:0 0 1rem;">' +
+        '<button type="button" data-mda-logout style="appearance:none;cursor:pointer;background:#5C3D2E;border:1px solid #5C3D2E;border-radius:999px;padding:.85rem 1.8rem;font:inherit;font-weight:700;color:#FFF8F1;">Se déconnecter</button></p>'
+      : '<p style="display:flex;gap:.7rem;flex-wrap:wrap;margin:0 0 1rem;">' +
+        '<button type="button" data-mda-tab="login" style="appearance:none;cursor:pointer;background:#5C3D2E;border:1px solid #5C3D2E;border-radius:999px;padding:.85rem 1.8rem;font:inherit;font-weight:700;color:#FFF8F1;">Se connecter</button>' +
+        '<button type="button" data-mda-tab="signup" style="appearance:none;cursor:pointer;background:transparent;border:1px solid #5C3D2E;border-radius:999px;padding:.85rem 1.8rem;font:inherit;font-weight:700;color:#5C3D2E;">Créer mon compte gratuit</button></p>') +
       (sbConfigured()
         ? '<p class="mda-lead">Ton compte MonDeen te suit sur tous tes appareils : ' +
           'ta progression, ton Planner, tes prières et tes préférences sont ' +
